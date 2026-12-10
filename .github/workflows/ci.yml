@@ -20,7 +20,8 @@ jobs:
       fail-fast: false
       matrix:
         # Kiro CLI runs on macOS and Linux only.
-        os: [ubuntu-latest, macos-latest]
+        # Pinned: ubuntu-latest is Ubuntu 26.04, where setup-python has no 3.9.
+        os: [ubuntu-24.04, macos-latest]
         python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0

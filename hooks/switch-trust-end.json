@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "switch-trust-end",
+      "description": "Report the remaining Kiro turns to Switch Trust when the session ends",
+      "trigger": "SessionEnd",
+      "action": { "type": "command", "command": "python3 __REPORTER__ end" },
+      "timeout": 15
+    }
+  ]
+}

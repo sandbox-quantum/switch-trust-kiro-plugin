@@ -1,0 +1,8 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local secrets/config (the reporter reads its key from ~/.switch-trust; never commit one)
+.env
+
+.DS_Store

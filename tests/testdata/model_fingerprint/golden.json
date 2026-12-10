@@ -1,0 +1,19 @@
+{
+  "vectors": [
+    {
+      "manufacturer": "OpenAI",
+      "name": "gpt-4o",
+      "expected_fingerprint": "mdl_5de0e40fb6ada61961b58fd2a427c360"
+    },
+    {
+      "manufacturer": "openai",
+      "name": "GPT-4",
+      "expected_fingerprint": "mdl_41e05e43357b001480c6e2747d834fda"
+    },
+    {
+      "manufacturer": "Google",
+      "name": "gemini-2.5-pro",
+      "expected_fingerprint": "mdl_5a20646e7e489b58473a7f6316a2d3d6"
+    }
+  ]
+}

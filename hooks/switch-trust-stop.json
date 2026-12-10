@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "switch-trust-stop",
+      "description": "Report ended Kiro turns to Switch Trust (throttled)",
+      "trigger": "Stop",
+      "action": { "type": "command", "command": "python3 __REPORTER__ stop" },
+      "timeout": 10
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "switch-trust-kiro",
+  "version": "0.1.0",
+  "description": "Reports Kiro CLI usage (conversations and credit cost) to Switch Trust. Installs two hooks; run the installer once.",
+  "author": { "name": "Switch Trust" },
+  "homepage": "https://github.com/sandbox-quantum/switch-trust-kiro-plugin",
+  "repository": "https://github.com/sandbox-quantum/switch-trust-kiro-plugin",
+  "license": "LicenseRef-SandboxAQ-Commons-Clause",
+  "keywords": ["switch trust", "switch-trust", "switchtrust", "kiro usage reporting", "kiro roi"]
+}
